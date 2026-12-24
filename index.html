@@ -68,7 +68,7 @@ button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .main{background:var(--hot);color:var(--ink)}.alt{background:var(--paper);color:var(--ink)}.sub{background:var(--sub)}
 button:disabled{cursor:default;opacity:.72}
 button:active:not(:disabled){filter:brightness(.9)}
-button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,.credit a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 button{line-height:1.1}
 .nums{margin:14px 0 0;font-size:14px;line-height:1.2}
 .nums b{display:block;font-size:29px;line-height:1;font-variant-numeric:tabular-nums}
@@ -144,7 +144,8 @@ h2{font-size:clamp(30px,8.5vw,36px);margin:0;line-height:1.05}
 }
 #keyHelp{color:#e3cedf;font:13px/1.3 system-ui;margin:-2px 0 12px}
 #resume{touch-action:none}
-#logbook .credit{margin:12px 0 0;text-align:center;color:#e3cedf;font-size:13px;line-height:1.45}
+#logbook .credit{margin:2px 0 0;text-align:center;color:#e3cedf;font-size:13px;line-height:1.45;text-wrap:balance}
+#logbook .credit a{display:inline-block;line-height:44px;white-space:nowrap;color:var(--accent);font-weight:600;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -183,7 +184,7 @@ h2{font-size:clamp(30px,8.5vw,36px);margin:0;line-height:1.05}
   <div class="sheetTitle"><h2 id="logTitle">Achievements</h2><b id="logCount"></b></div>
   <p id="career"></p><ol id="awards"></ol>
   <button class="alt wide" id="logBack">Back</button>
-  <p class="credit">Booster Pilot 1.0 · © 2026 Tomáš Mičo · MIT License</p>
+  <p class="credit">Booster Pilot 1.0 · © 2026 <a href="https://www.linkedin.com/in/tomas-mico/" target="_blank" rel="noopener noreferrer" aria-label="Tomáš Mičo on LinkedIn (opens in a new tab)" title="Tomáš Mičo on LinkedIn">Tomáš Mičo</a> · MIT License</p>
 </section>
 <section class="sheet" id="challenge" aria-labelledby="challengeTitle" hidden>
   <h2 id="challengeTitle">Daily challenge</h2>
